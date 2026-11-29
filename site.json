@@ -1,0 +1,19 @@
+{
+  "name": "Nebula",
+  "company": "Codelith",
+  "address": "Manpada, Thane, Maharashtra, India",
+  "email": "sidveil52@gmail.com",
+  "officer": "Siddharth Tiwari",
+  "officerTitle": "Grievance Officer and Data Protection contact",
+  "minAge": 18,
+  "refundDays": 7,
+  "jurisdiction": "Thane, Maharashtra",
+  "legalVersion": "2026-11-29",
+  "effective": "29 November 2026",
+  "freeServerLimit": 3,
+  "plusServerLimit": 15,
+  "plans": [
+    { "id": "plus_month", "label": "30 days", "days": 30, "paise": 7900 },
+    { "id": "plus_year", "label": "365 days", "days": 365, "paise": 69900 }
+  ]
+}

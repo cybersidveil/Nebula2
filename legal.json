@@ -1,0 +1,93 @@
+{
+  "terms": {
+    "title": "Terms of Service",
+    "intro": "These terms are the agreement between you and {{company}} for using {{name}}. Please read them. They are written to be understood, not to hide anything.",
+    "sections": [
+      { "h": "1. About these terms", "p": ["{{name}} is a chat service run by {{company}}, {{address}} ('we', 'us'). By creating an account or using {{name}} you agree to these terms, our Privacy Policy and our Community Guidelines. If you do not agree, please do not use {{name}}."] },
+      { "h": "2. Who can use {{name}}", "p": ["You must be {{minAge}} years or older. Indian law treats anyone under 18 as a child and requires verified parental consent before a service handles a child's data. We do not offer that, so we do not allow accounts for people under {{minAge}}.", "If we learn that an account belongs to someone under {{minAge}}, we will delete it. You must give accurate information and be legally able to enter into a contract."] },
+      { "h": "3. Your account", "p": ["You are responsible for your account and everything done through it. Keep your password private and tell us at {{email}} if you think someone else has access. One person, one account. Usernames that impersonate other people or brands can be changed or removed."] },
+      { "h": "4. Servers, channels and messages", "p": ["Users create servers. A server owner and the admins they appoint can set up channels, remove messages, remove members and ban people from that server. They are responsible for how their community is run.", "Messages in a server are visible to the members of that server. Direct messages are visible only to the two people in them. We do not read messages as a routine. We may look at specific content when it is reported to us, when needed to keep {{name}} safe, or when the law requires it."] },
+      { "h": "5. What you may not do", "p": ["Follow our Community Guidelines. In short, you may not:"], "ul": ["post anything illegal, or anything that sexualises children (we report this to the authorities)", "harass, threaten, stalk, or share other people's private information", "spread hate, scams, malware or spam", "pretend to be someone else", "scrape, overload, reverse engineer or attack the service", "avoid a ban or other action taken against you"] },
+      { "h": "6. Your content", "p": ["You own what you post. You give us a worldwide, non-exclusive, royalty-free licence to store, display and send your content only as needed to run {{name}} for you and for the people you share it with. The licence ends when you delete the content or your account, apart from short-term backups.", "You confirm you have the right to post what you post and that it does not break any law or anyone's rights."] },
+      { "h": "7. Reports and moderation", "p": ["You can report messages and people inside the app. Server owners and admins see reports for their server. We can remove content or suspend accounts that break these terms or the law.", "We act as an intermediary under the Information Technology Act, 2000. We act on valid legal orders and notices. To complain about content or about how we handled a report, write to our Grievance Officer (see Contact)."] },
+      { "h": "8. {{name}} Plus (paid membership)", "p": ["{{name}} Plus is optional. The basic service stays free.", "Plus is sold as a prepaid pass for a fixed period: {{price30}} for 30 days or {{price365}} for 365 days. Prices are in Indian rupees and include applicable taxes. The price is shown before you pay. There is no automatic renewal and no recurring debit. Buying again adds the new period to the end of your current one.", "Plus currently includes a Plus badge, profile banners, and a higher limit on servers you can own ({{plusServerLimit}} instead of {{freeServerLimit}}). We may add to this list. When your Plus period ends, those extras stop, and your messages, servers and profile stay as they are, except that you cannot create new servers beyond the free limit.", "Payments are handled by Razorpay. We never see or store your card, UPI or bank details. Refunds are covered in our Refund Policy. We may change prices for future purchases. We will not change the price of a pass you have already paid for."] },
+      { "h": "9. Ending your account", "p": ["You can delete your account any time in Settings. Servers you own are deleted with it. We may suspend or end an account that breaks these terms, puts others at risk, or where the law requires it. If we end your account for breaking the rules, remaining Plus time is not refunded."] },
+      { "h": "10. The service", "p": ["We work to keep {{name}} running, but we cannot promise it will always be available or error free. We may change, pause or stop features. If we ever shut {{name}} down, we will tell you in advance and refund unused Plus time."] },
+      { "h": "11. Disclaimers", "p": ["To the extent the law allows, {{name}} is provided 'as is' without promises about fitness for a particular purpose. We are not responsible for what other users post, even though we try to act on reports quickly."] },
+      { "h": "12. Limits on our liability", "p": ["To the extent the law allows, we are not liable for indirect or consequential losses. Our total liability to you for any claim is limited to the amount you paid us in the 12 months before the claim, or Rs 1,000 if you paid nothing.", "Nothing in these terms takes away rights you have under Indian law, including the Consumer Protection Act, 2019."] },
+      { "h": "13. Your responsibility for your content", "p": ["If your unlawful content or your breach of these terms leads to a claim against us, you agree to reimburse our reasonable losses from that claim."] },
+      { "h": "14. Governing law and disputes", "p": ["These terms are governed by the laws of India. Please write to us first at {{email}} so we can try to fix the problem. If we cannot, the courts at {{jurisdiction}} have jurisdiction, without limiting any right you have as a consumer to approach a consumer commission."] },
+      { "h": "15. Changes to these terms", "p": ["We may update these terms. For significant changes we will notify you in the app or by email before they take effect and ask you to accept them again. The date at the top shows the current version."] },
+      { "h": "16. Contact", "p": ["{{company}}, {{address}}. Email: {{email}}. Grievance Officer: {{officer}}."] }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "This policy explains what personal data {{name}} collects, why, who sees it, how long we keep it, and the choices you have. It is written to meet the requirements of India's Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000.",
+    "sections": [
+      { "h": "1. Who we are", "p": ["{{company}}, {{address}}, runs {{name}} and decides why and how your personal data is used (a 'Data Fiduciary' under the DPDP Act). Contact: {{email}}."] },
+      { "h": "2. Data we collect", "p": ["Only what the service needs:"], "ul": ["Account: your email address, username, password (stored only as a secure hash by our authentication provider), and, if you use Google sign-in, the name, email and picture Google shares with us.", "Profile: display name, bio, profile picture, banner, colour, and your privacy settings, all of which you choose.", "Content: messages, images, reactions, replies, pins, servers and channels you create or join, who you follow and who follows you, people you block, and reports you file.", "Payments: for Plus, we keep the order and payment ID, plan, amount, status and date. Razorpay handles your card, UPI or bank details. We do not receive or store them.", "Technical: IP address, browser and device type, and security logs, kept briefly to run and protect the service.", "Consent record: the version of the terms you accepted and when."] },
+      { "h": "3. Why we use it", "p": ["We use your data to create and secure your account, deliver messages in real time, show your profile to others as you set it, process Plus purchases, respond to reports and legal requests, prevent abuse, and send essential account emails such as password resets.", "We use your data on the basis of your consent, which you give when you sign up and can withdraw by deleting your account, and for purposes the law allows, such as complying with legal obligations."] },
+      { "h": "4. What we do not do", "p": ["We do not sell your data. We do not show advertising. We do not track your behaviour across other websites or build advertising profiles. We use no analytics or advertising cookies."] },
+      { "h": "5. Who can see what", "p": ["Messages in a server are visible to that server's members. Direct messages are visible only to the two people in them. Your username, display name, picture, bio, banner, Plus badge, and follower and following counts are visible to other signed-in users. Your email address is never shown to other users. You can control who may start a direct message with you and whether your online status is shown, in Settings, Privacy."] },
+      { "h": "6. Service providers we use", "p": ["We share data only with providers that help us run {{name}}, under their own security commitments:"], "ul": ["Supabase: database, sign-in, file storage and real-time messaging.", "Vercel: hosting of the website and application.", "Razorpay: payment processing for Plus.", "Google: only if you choose to sign in with Google."] },
+      { "h": "7. Where your data is stored", "p": ["Our providers may store and process data on servers inside or outside India. We choose providers that protect data with encryption and access controls. We will not transfer data to any country the Government of India restricts for this purpose."] },
+      { "h": "8. How long we keep data", "p": ["We keep your data until you delete it or your account. When you delete your account, your profile, your messages and the servers you own are deleted. Copies may remain in backups for a short period until they are overwritten.", "Payment records are kept for as long as tax and accounting laws require, with your link to the account removed once the account is deleted."] },
+      { "h": "9. Your rights", "p": ["Under the DPDP Act you can:"], "ul": ["get a summary of the data we hold about you (Settings, Privacy, Download my data gives you a file)", "correct or update your data (Settings, Profile)", "have your data erased (Settings, Account, Delete account)", "withdraw your consent, which ends your account", "nominate another person to exercise these rights if you die or cannot act for yourself", "complain to us, and to the Data Protection Board of India if we do not resolve your complaint"] },
+      { "h": "10. Grievance redressal", "p": ["For any privacy question or complaint, contact {{officer}} ({{officerTitle}}) at {{email}}. We acknowledge complaints within 24 hours and aim to resolve them within 15 days, and in any case within the time the law allows. If you are not satisfied, you may approach the Data Protection Board of India."] },
+      { "h": "11. Security", "p": ["Data is encrypted in transit. Access to data is limited by row-level rules in our database so users only reach what they are allowed to see. Payment confirmations are checked cryptographically. No system is perfectly secure. If a breach affects your personal data, we will tell you and the authorities as the law requires."] },
+      { "h": "12. Cookies", "p": ["{{name}} uses only the cookies needed to keep you signed in. We do not use advertising or tracking cookies. If we add analytics later, we will update this policy and ask for your consent where required."] },
+      { "h": "13. Children", "p": ["{{name}} is for people aged {{minAge}} and over. We do not knowingly collect data from anyone under {{minAge}}. If you believe a child has an account, write to {{email}} and we will remove it."] },
+      { "h": "14. Changes to this policy", "p": ["We may update this policy. For significant changes we will tell you in the app or by email. The date at the top shows the current version."] }
+    ]
+  },
+  "refund": {
+    "title": "Cancellation and Refund Policy",
+    "intro": "This policy covers {{name}} Plus. The basic {{name}} service is free, so there is nothing to refund there.",
+    "sections": [
+      { "h": "1. No subscription to cancel", "p": ["Plus is a prepaid pass for 30 or 365 days. It does not renew by itself and we never debit your account again. You do not need to cancel anything. Your Plus access simply ends when the period ends."] },
+      { "h": "2. When we refund", "p": ["We will refund the full amount if:"], "ul": ["you were charged but Plus was not activated and we cannot fix it", "you were charged more than once for the same purchase", "you ask within {{refundDays}} days of your first Plus purchase, for any reason", "{{name}} was shut down or Plus was withdrawn before your period ended (we refund the unused time)"] },
+      { "h": "3. When we do not refund", "p": ["We do not refund after the {{refundDays}}-day window for a change of mind, or when your account was suspended or ended for breaking our Terms or Community Guidelines."] },
+      { "h": "4. How to ask", "p": ["Email {{email}} from the address on your account with your Razorpay payment ID. You can find it in Settings, Membership. We reply within 2 business days."] },
+      { "h": "5. How long a refund takes", "p": ["Approved refunds go back to the original payment method through Razorpay. Banks usually take 5 to 7 business days to show it. When a refund is processed, the matching Plus time is removed from your membership."] },
+      { "h": "6. Failed or pending payments", "p": ["If money left your account but the payment failed, your bank or Razorpay normally returns it automatically within 5 to 7 business days. If it does not, write to us with the payment details and we will help."] }
+    ]
+  },
+  "delivery": {
+    "title": "Delivery Policy",
+    "intro": "{{name}} Plus is a digital service. Nothing is shipped.",
+    "sections": [
+      { "h": "How you receive Plus", "p": ["Your membership turns on in your account as soon as your payment is confirmed. This normally takes a few seconds. You do not need to do anything.", "If your payment succeeded but Plus is not showing after 30 minutes, write to {{email}} with your payment ID and we will fix it or refund you."] },
+      { "h": "Where it applies", "p": ["Plus works anywhere {{name}} works, on any device you sign in to with your account."] }
+    ]
+  },
+  "guidelines": {
+    "title": "Community Guidelines",
+    "intro": "{{name}} is for people to talk. These rules keep it safe enough to do that.",
+    "sections": [
+      { "h": "Be decent to people", "ul": ["No harassment, bullying, threats or stalking.", "No hate against people for who they are, including caste, religion, gender, sexuality, disability, nationality or ethnicity.", "No sharing of someone's private information such as phone number, address or private photos."] },
+      { "h": "Keep it legal and safe", "ul": ["Zero tolerance for any sexual content involving minors. We remove it, ban the account and report it to the authorities.", "No sexual content shared with people who did not agree to see it.", "No promotion of self-harm, and no threats of violence.", "No scams, fraud, phishing, fake giveaways or malware.", "No illegal goods or services, and nothing that breaks Indian law."] },
+      { "h": "Be real", "ul": ["No impersonation of other people, brands or staff.", "No spam, mass messaging or bot-like behaviour.", "No ban evasion with new accounts."] },
+      { "h": "How we enforce", "p": ["Server owners and admins moderate their own servers. We act on reports across {{name}}. Depending on the case we may remove content, warn you, suspend you, or end your account. Serious cases go straight to a ban."] },
+      { "h": "Reporting and appeals", "p": ["Use Report on any message or profile. If you think we got something wrong, email {{email}} and a person will look at it again."] }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "intro": "We are a small team and we read every message.",
+    "sections": [
+      { "h": "Support", "p": ["Email: {{email}}", "We reply within 2 business days. For payment problems, include your Razorpay payment ID from Settings, Membership."] },
+      { "h": "Business details", "p": ["{{company}}", "{{address}}"] },
+      { "h": "Grievance Officer", "p": ["Name: {{officer}} ({{officerTitle}})", "Email: {{email}}", "We acknowledge complaints within 24 hours and aim to resolve them within 15 days. This applies to complaints about content, privacy and your data."] }
+    ]
+  },
+  "about": {
+    "title": "About {{name}}",
+    "intro": "{{name}} is a chat app for your crew: servers, channels, direct messages, and a calm glass look that stays out of the way.",
+    "sections": [
+      { "h": "What it is", "p": ["Create a server, invite your friends with a code, and talk in channels or in private messages. Share images, react to messages, follow people, and manage your profile."] },
+      { "h": "Who makes it", "p": ["{{name}} is built by {{company}}, a web and app development studio based in {{address}}."] },
+      { "h": "{{name}} Plus", "p": ["The core app is free. {{name}} Plus is an optional prepaid pass that adds a badge, profile banners and more server slots, and it helps us keep the app running."] }
+    ]
+  }
+}
